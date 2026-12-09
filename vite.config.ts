@@ -8,10 +8,22 @@ export default defineConfig({
   plugins: [react(), tailwindcss(), createLocalMusicPlugin(__dirname)],
   server: {
     host: true,
-    allowedHosts: ['pulsemusic.com', 'www.pulsemusic.com', 'localhost', '127.0.0.1'],
+    allowedHosts: [
+      'pulsemusic.com',
+      'www.pulsemusic.com',
+      'localhost',
+      '127.0.0.1',
+      '.onrender.com',
+    ],
   },
   preview: {
     host: true,
-    allowedHosts: ['pulsemusic.com', 'www.pulsemusic.com', 'localhost', '127.0.0.1'],
+    allowedHosts: [
+      'pulsemusic.com',
+      'www.pulsemusic.com',
+      'localhost',
+      '127.0.0.1',
+      '.onrender.com',
+    ],
   },
 });
