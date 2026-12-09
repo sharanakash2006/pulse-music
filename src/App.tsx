@@ -15,6 +15,7 @@ import {
   Shuffle,
   Sparkles,
   Upload,
+  UserPlus,
   X,
 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
@@ -283,7 +284,18 @@ export default function App() {
               </button>
             </div>
 
-            <div className="p-1.5">
+            <div className="p-1.5 space-y-0.5">
+              <button
+                type="button"
+                onClick={() => {
+                  setAccountMenuOpen(false);
+                  auth.logout();
+                }}
+                className="w-full flex items-center gap-2.5 px-3 py-2 rounded-lg hover:bg-white/10 text-xs text-emerald-300 font-semibold"
+              >
+                <UserPlus size={15} />
+                Create / Switch Account
+              </button>
               <button
                 type="button"
                 onClick={auth.logout}
