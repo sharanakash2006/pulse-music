@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+data/pulse-db.json
+*.log
+android/.gradle/
+android/app/build/
+android/build/
+.DS_Store

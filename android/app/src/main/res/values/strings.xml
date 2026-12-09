@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">pulsemusic.com</string>
+    <string name="title_activity_main">pulsemusic.com</string>
+    <string name="package_name">com.pulsemusic.app</string>
+    <string name="custom_url_scheme">com.pulsemusic.app</string>
+</resources>

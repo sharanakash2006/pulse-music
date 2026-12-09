@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #06080d;
+    color: #ffffff;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom sleek range slider for seek & volume */
+input[type="range"].spotify-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].spotify-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type="range"].spotify-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 13px;
+  width: 13px;
+  border-radius: 9999px;
+  background: #ffffff;
+  margin-top: -4.5px;
+  box-shadow: 0 0 10px rgba(29, 185, 84, 0.7), 0 2px 6px rgba(0, 0, 0, 0.6);
+  transition: transform 0.14s ease;
+}
+
+input[type="range"].spotify-range:hover::-webkit-slider-thumb,
+input[type="range"].spotify-range:active::-webkit-slider-thumb {
+  transform: scale(1.25);
+}
+
+/* Hide scrollbars cleanly while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes eq-bar-1 {
+  0%, 100% { height: 22%; }
+  50% { height: 95%; }
+}
+@keyframes eq-bar-2 {
+  0%, 100% { height: 82%; }
+  50% { height: 30%; }
+}
+@keyframes eq-bar-3 {
+  0%, 100% { height: 42%; }
+  50% { height: 90%; }
+}
+@keyframes eq-bar-4 {
+  0%, 100% { height: 68%; }
+  50% { height: 24%; }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse-aurora {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.06); }
+}
+
+.animate-eq-1 { animation: eq-bar-1 0.72s ease-in-out infinite; }
+.animate-eq-2 { animation: eq-bar-2 0.58s ease-in-out infinite; }
+.animate-eq-3 { animation: eq-bar-3 0.86s ease-in-out infinite; }
+.animate-eq-4 { animation: eq-bar-4 0.64s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 14s linear infinite; }
+.animate-aurora { animation: pulse-aurora 7s ease-in-out infinite; }
