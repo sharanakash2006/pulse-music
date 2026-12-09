@@ -19,10 +19,10 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: npm ci
-      - run: npm run cap:sync
+      - run: npm run build && npx cap sync android
       - name: Build Debug APK
         working-directory: android
-        run: chmod +x gradlew && ./gradlew assembleDebug
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: pulsemusic-android-apk
